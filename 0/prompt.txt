@@ -1,0 +1,1 @@
+create a new directory in quest1-internship called "facial emotion detection" and write the code to detect what facial expression someone is making while their camera is enabled. Also make a cute, pastel UI for it that doesn't give AI-coded vibes, I want something simple yet cute. any questions?

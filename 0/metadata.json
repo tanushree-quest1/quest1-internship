@@ -1,0 +1,52 @@
+{
+  "cli_version": "0.10.0",
+  "checkpoint_id": "01M070A2T9R7REXZJ4EDVFY6A3",
+  "session_id": "ses_ff1ff6368ffevkBCwjYkL7x8kY",
+  "strategy": "manual-commit",
+  "created_at": "2026-08-17T04:40:07.9156667Z",
+  "branch": "main",
+  "checkpoints_count": 2,
+  "save_step_count": 1,
+  "files_touched": [
+    "facial-emotion-detection/app.py",
+    "facial-emotion-detection/requirements.txt",
+    "facial-emotion-detection/static/script.js",
+    "facial-emotion-detection/static/style.css",
+    "facial-emotion-detection/templates/index.html"
+  ],
+  "agent": "OpenCode",
+  "model": "big-pickle",
+  "turn_id": "b4893c01d0ad",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 15346,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 108224,
+    "output_tokens": 5510,
+    "api_call_count": 10
+  },
+  "session_metrics": {
+    "turn_count": 2
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-08-17T04:40:07.9030077Z",
+    "agent_lines": 533,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 533,
+    "total_lines_changed": 533,
+    "agent_percentage": 100,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    }
+  ]
+}
